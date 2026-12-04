@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "runtime": "web",
+  "id": "bspeng922.chess-3d",
+  "version": "1.1.0",
+  "name": {
+    "zh-CN": "弈境 · 3D 国际象棋",
+    "en-US": "Yijing · 3D Chess"
+  },
+  "description": {
+    "zh-CN": "3D 国际象棋，支持局域网对战、五级电脑对手、经典棋局复盘、棋谱存档和可配置氛围特效。",
+    "en-US": "3D chess with LAN multiplayer, five computer difficulty levels, classic games, saved replays, and configurable ambient effects."
+  },
+  "defaultLocale": "zh-CN",
+  "minHostVersion": "0.2.5",
+  "sdkVersion": 1,
+  "entry": "index.html",
+  "capabilities": [],
+  "lanSession": {
+    "protocol": 1,
+    "sendChatMessage": true,
+    "invitation": {
+      "zh-CN": {
+        "title": "国际象棋对战邀请",
+        "body": "邀请你进行一局 3D 国际象棋。",
+        "acceptLabel": "接受对战",
+        "declineLabel": "拒绝"
+      },
+      "en-US": {
+        "title": "Chess invitation",
+        "body": "You've been invited to a 3D chess match.",
+        "acceptLabel": "Accept match",
+        "declineLabel": "Decline"
+      }
+    }
+  }
+}
