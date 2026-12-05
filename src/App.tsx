@@ -49,7 +49,7 @@ const LAN_END_REASON = {
   insufficientMaterial: '子力不足判和',
   repetition: '三次重复局面判和',
   fiftyMove: '五十回合规则判和',
-  resigned: '主动认输',
+  resigned: '认输',
 } satisfies Record<NonNullable<LanMatch['outcome']>['reason'], string>;
 
 function findKingSquare(chess: Chess, color: Color): Square | null {
@@ -321,7 +321,10 @@ export default function App() {
       const { winner, reason } = match.outcome;
       const board = new Chess(last?.fen ?? INITIAL_FEN);
       const winPct = winner === 'draw' ? 50 : winner === 'w' ? 100 : 0;
-      triggerGameOver(winner, LAN_END_REASON[reason], records, winPct, last?.evalLabel ?? '0.0', board, match);
+      const resultLabel = reason === 'resigned' && winner !== 'draw'
+        ? (winner === 'w' ? '黑方认输' : '白方认输')
+        : LAN_END_REASON[reason];
+      triggerGameOver(winner, resultLabel, records, winPct, last?.evalLabel ?? '0.0', board, match);
     }
   }, [lan.match, cameraPreset, cancelPendingAsync, phase, triggerGameOver]);
 
