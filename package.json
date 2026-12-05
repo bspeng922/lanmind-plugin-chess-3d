@@ -11,7 +11,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "tsc --noEmit",
-    "test": "tsx --test src/chess/engine.test.ts src/chess/lanChess.test.ts src/scene/environmentConfig.test.ts",
+    "test": "tsx --test src/chess/engine.test.ts src/chess/lanChess.test.ts src/chess/savedGames.test.ts src/scene/environmentConfig.test.ts",
     "package:unsigned": "npm run build && node scripts/package.mjs"
   },
   "dependencies": {
