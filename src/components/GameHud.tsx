@@ -116,7 +116,7 @@ export function GameHud({
       <div className="flex items-start justify-between gap-2 sm:gap-4 p-2.5 sm:p-4">
         {/* Top-Left Compact Match Readout */}
         <div
-          className="pointer-events-auto rounded-lg bg-[#0d1018]/90 border border-amber-200/18 px-2.5 py-2 sm:px-3.5 sm:py-2.5 shadow-lg min-w-0 max-w-[54vw] sm:max-w-md"
+          data-glass-surface="panel" className="pointer-events-auto rounded-lg bg-[#0d1018]/90 border border-amber-200/18 px-2.5 py-2 sm:px-3.5 sm:py-2.5 shadow-lg min-w-0 max-w-[54vw] sm:max-w-md"
           data-testid="hud-status-card"
         >
           <div className="flex items-center gap-2 flex-wrap">

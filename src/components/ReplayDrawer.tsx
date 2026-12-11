@@ -109,7 +109,7 @@ export function ReplayDrawer({
   return (
     <aside
       aria-label="复盘与胜率分析面板"
-      data-testid="replay-analysis-drawer"
+      data-testid="replay-analysis-drawer" data-glass-surface="panel"
       className="absolute top-16 right-3 bottom-24 z-30 w-[min(360px,92vw)] rounded-xl bg-[#0d1018]/95 border border-amber-200/22 shadow-2xl flex flex-col overflow-hidden pointer-events-auto"
     >
       {/* Drawer Header */}

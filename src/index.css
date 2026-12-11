@@ -62,3 +62,57 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+:root[data-glass-effect] {
+  --chess-glass-panel: rgba(17, 23, 42, .69);
+  --chess-glass-edge: rgba(238, 219, 167, .34);
+  --chess-glass-rim: rgba(255, 246, 217, .30);
+  --chess-glass-sheen: linear-gradient(152deg, rgba(255, 239, 197, .19), transparent 46%),
+    linear-gradient(330deg, rgba(95, 127, 212, .21), transparent 49%);
+}
+
+:root[data-glass-effect] [data-glass-surface] {
+  background-color: var(--chess-glass-panel);
+  background-image: var(--chess-glass-sheen);
+  border-color: var(--chess-glass-edge);
+  box-shadow: inset 0 1px 0 var(--chess-glass-rim), 0 16px 42px -16px rgba(0, 0, 0, .82);
+}
+
+:root[data-glass-effect] [data-glass-surface]:not([data-glass-surface="group"]) {
+  -webkit-backdrop-filter: blur(17px) saturate(155%);
+  backdrop-filter: blur(17px) saturate(155%);
+}
+
+:root[data-glass-effect] :is(button, select, input:not([type="file"]), summary) {
+  background-image: var(--chess-glass-sheen);
+  box-shadow: inset 0 0 0 1px var(--chess-glass-edge), inset 0 1px 0 var(--chess-glass-rim);
+}
+
+:root[data-glass-effect] :is(button[aria-pressed="true"], button[aria-selected="true"]) {
+  box-shadow: inset 0 0 0 1px rgba(255, 214, 123, .55), 0 0 10px rgba(255, 204, 103, .23);
+}
+
+:root[data-glass-effect] :is(button, select, input, summary):focus-visible {
+  outline: 2px solid #f3d17d;
+  outline-offset: 2px;
+}
+
+@keyframes chess-glass-rise {
+  0% { opacity: .28; translate: 0 12px; scale: .94; }
+  66% { opacity: 1; translate: 0 -2px; scale: 1.008; }
+  100% { opacity: 1; translate: 0 0; scale: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-glass-effect] [data-glass-surface="dialog"] { animation: chess-glass-rise 340ms ease-out; }
+  :root[data-glass-effect] :is(button, select, summary) {
+    transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease,
+      box-shadow 180ms ease, scale 240ms cubic-bezier(.2, 1.5, .4, 1);
+  }
+  :root[data-glass-effect] :is(button:not(:disabled), summary):active { scale: .955; }
+}
+
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
+  :root[data-glass-effect] { --chess-glass-panel: #111727; --chess-glass-sheen: none; }
+  :root[data-glass-effect] [data-glass-surface] { -webkit-backdrop-filter: none; backdrop-filter: none; }
+}

@@ -41,7 +41,7 @@ export function TitleOverlay({
       />
 
       {/* Main Left-Third Editorial Lockup */}
-      <div className="relative z-10 my-auto max-w-[400px] pointer-events-auto space-y-4">
+      <div data-glass-surface="panel" className="relative z-10 my-auto max-w-[400px] pointer-events-auto space-y-4">
         <div className="flex items-center gap-4">
           <img
             src={`${import.meta.env.BASE_URL}icon.svg`}
@@ -66,7 +66,7 @@ export function TitleOverlay({
           <div className="grid grid-cols-2 gap-3">
             <div>
               <div className="text-xs text-stone-400 mb-1.5">对弈模式</div>
-              <div className="grid grid-cols-2 gap-1 p-1 rounded-lg bg-[#12151f] border border-white/10">
+              <div data-glass-surface="group" className="grid grid-cols-2 gap-1 p-1 rounded-lg bg-[#12151f] border border-white/10">
                 <button
                   type="button"
                   disabled={invitePending}
@@ -97,7 +97,7 @@ export function TitleOverlay({
 
             {gameMode === 'ai' && <div>
               <div className="text-xs text-stone-400 mb-1.5">执子阵营</div>
-              <div className="grid grid-cols-2 gap-1 p-1 rounded-lg bg-[#12151f] border border-white/10">
+              <div data-glass-surface="group" className="grid grid-cols-2 gap-1 p-1 rounded-lg bg-[#12151f] border border-white/10">
                 <button
                   type="button"
                   onClick={() => onSelectColor('w')}
@@ -133,7 +133,7 @@ export function TitleOverlay({
                   {activeDiff.name} · ELO {activeDiff.elo}
                 </span>
               </div>
-              <div className="grid grid-cols-5 gap-1 p-1 rounded-lg bg-[#12151f] border border-white/10">
+              <div data-glass-surface="group" className="grid grid-cols-5 gap-1 p-1 rounded-lg bg-[#12151f] border border-white/10">
                 {DIFFICULTIES.map((d) => (
                   <button
                     key={d.id}

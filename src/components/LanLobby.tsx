@@ -44,7 +44,7 @@ export function LanLobby({ api, match, pending, error, onInvite, onCancel }: Lan
     || (phase === 'expired' ? '对战邀请已过期。' : '');
 
   return (
-    <div className="space-y-2 rounded-lg border border-white/12 bg-[#12151f] p-2.5 text-sm">
+    <div data-glass-surface="panel" className="space-y-2 rounded-lg border border-white/12 bg-[#12151f] p-2.5 text-sm">
       {!api ? (
         <p className="text-stone-300">在支持局域网对战的 LanMind 桌面版中打开此插件。</p>
       ) : waiting ? (

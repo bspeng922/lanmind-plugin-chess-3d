@@ -213,7 +213,7 @@ export function BottomDock({
         {/* Unified Horizontal Control Dock */}
         <div
           className="pointer-events-auto w-full rounded-xl bg-[#0d1018]/94 border border-amber-200/20 shadow-2xl overflow-hidden"
-          data-testid="bottom-control-dock"
+          data-testid="bottom-control-dock" data-glass-surface="panel"
         >
           {/* Compact Tab Strip */}
           <div className="flex items-center justify-between gap-2 px-2 sm:px-3 py-1.5 sm:py-2 border-b border-white/8 overflow-x-auto chess-scroll">

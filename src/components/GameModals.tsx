@@ -23,7 +23,7 @@ export function PromotionModal({ color, onSelect, onCancel }: PromotionModalProp
         initial={{ opacity: 0, scale: 0.92, y: 12 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
-        role="dialog"
+        role="dialog" data-glass-surface="dialog"
         aria-modal="true"
         aria-label="兵升变选择"
         className="w-full max-w-sm rounded-xl bg-[#121622] border border-amber-300/40 p-5 shadow-2xl space-y-4"
@@ -72,7 +72,7 @@ export function PauseModal({ onResume, onRestart, onReturnTitle }: PauseModalPro
         initial={{ opacity: 0, scale: 0.94 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-        role="dialog"
+        role="dialog" data-glass-surface="dialog"
         aria-modal="true"
         aria-label="对局暂停"
         className="w-full max-w-xs rounded-xl bg-[#111520] border border-amber-200/30 p-6 shadow-2xl space-y-5 text-center"
@@ -178,7 +178,7 @@ export function GameOverModal({
         initial={{ opacity: 0, scale: 0.88, y: 24 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-        role="dialog"
+        role="dialog" data-glass-surface="dialog"
         aria-modal="true"
         aria-label="对局结算"
         data-testid="gameover-settlement-modal"

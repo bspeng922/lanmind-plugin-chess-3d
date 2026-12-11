@@ -12,10 +12,10 @@
 
 ## 安装到 LanMind
 
-需要 **LanMind 0.2.5 或更新版本**。从含弈境插件的 Windows 部署包中取出 `plugins/chess-3d-1.1.0-unsigned.zip`，也可以从 GitHub 下载源码后生成安装包。[生成插件安装包](#生成插件安装包)
+需要 **LanMind 0.2.5 或更新版本**。从 [GitHub Releases](https://github.com/bspeng922/lanmind-plugin-chess-3d/releases) 下载 `chess-3d-<版本>-unsigned.zip`，也可以从 Windows 部署包的 `plugins/` 目录取出安装包。[生成插件安装包](#生成插件安装包)
 
 1. 在 LanMind 中打开 **系统设置 → 功能与插件 → 导入插件包**。
-2. 选择 `chess-3d-1.1.0-unsigned.zip`，阅读未签名提示并确认。
+2. 选择 `chess-3d-<版本>-unsigned.zip`，阅读未签名提示并确认。
 3. 启用插件，从左侧导航栏打开弈境。
 
 ## 局域网对战
@@ -55,7 +55,7 @@ npm run build
 npm run package:unsigned
 ```
 
-产物为 `release/chess-3d-1.1.0-unsigned.zip`，包含可运行的静态文件和带资源 SHA-256 哈希的 `manifest.json`。
+产物为 `release/chess-3d-<版本>-unsigned.zip`，包含可运行的静态文件和带资源 SHA-256 哈希的 `manifest.json`。
 
 ## 目录
 
