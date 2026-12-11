@@ -114,5 +114,8 @@
 
 @media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
   :root[data-glass-effect] { --chess-glass-panel: #111727; --chess-glass-sheen: none; }
-  :root[data-glass-effect] [data-glass-surface] { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  :root[data-glass-effect] [data-glass-surface]:not([data-glass-surface="group"]) {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
