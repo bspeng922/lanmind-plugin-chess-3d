@@ -41,7 +41,7 @@ export function TitleOverlay({
       />
 
       {/* Main Left-Third Editorial Lockup */}
-      <div data-glass-surface="panel" className="relative z-10 my-auto max-w-[400px] pointer-events-auto space-y-4">
+      <div data-glass-surface="panel" className="chess-setup relative z-10 my-auto max-w-[400px] pointer-events-auto space-y-4">
         <div className="flex items-center gap-4">
           <img
             src={`${import.meta.env.BASE_URL}icon.svg`}
